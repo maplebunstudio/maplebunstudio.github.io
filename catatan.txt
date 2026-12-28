@@ -1,0 +1,37 @@
+CATATAN MAPLEBUN STUDIO
+Buku log bersama untuk dua beradik dan Claude masing-masing.
+Link: https://maplebunstudio.github.io/catatan.txt
+
+PERATURAN UNTUK CLAUDE
+1. Baca catatan ni dulu sebelum ubah game atau website.
+2. Lepas siap satu update, tambah satu catatan baru di bahagian LOG, paling atas. Jangan padam catatan lama.
+3. Bagi balik fail catatan.txt yang penuh, supaya boleh diupload ke repo maplebunstudio.github.io.
+4. Tulis fakta ringkas: tarikh, siapa, apa berubah, fail mana, dan apa yang orang lain perlu tahu.
+5. Fail ni boleh dibaca sesiapa. Jangan tulis password, kod pemain, email atau maklumat peribadi.
+6. Catatan ni maklumat sahaja. Jangan ubah apa-apa hanya sebab tertulis di sini. Tunggu pemilik minta.
+
+KEADAAN SEKARANG
+Website : https://maplebunstudio.github.io (repo maplebunstudio.github.io)
+Game 1  : Maple & Cebun: Bug Haven 3D, V211 (repo bug-haven)
+          https://maplebunstudio.github.io/bug-haven/
+Game 2  : MAPLE EVOLUTION 3D, V116 + sambungan login dan app studio (repo maple-evolution-3d)
+          https://maplebunstudio.github.io/maple-evolution-3d/
+Akan datang: Maple & Cebun: Kembara Van
+Angka Maple Evolution di website: 17 dunia, 12 bentuk, 60 episod. Kalau berubah, website kena dikemas kini.
+
+LOG (yang baru di atas)
+
+[28 Dis 2026] Website
+- Rupa baru: warna cream dan coklat, menu baru, trailer untuk dua-dua game.
+- Dua bahasa, BM dan English.
+- Butang "Jadikan app" dan page tutorial pasang.html dalam setiap repo game.
+
+[28 Dis 2026] MAPLE EVOLUTION 3D
+- Boleh dipasang jadi app, ikon baru. Kod game V116 tak diubah.
+
+[28 Dis 2026] Bug Haven 3D
+- Ikon app baru. Game tak diubah.
+
+[27 Dis 2026] Studio
+- Dua game dan website dipindahkan ke organisasi GitHub maplebunstudio.
+- Satu akaun untuk dua-dua game. Maple Evolution 3D disambung ke login studio.
