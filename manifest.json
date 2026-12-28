@@ -1,0 +1,9 @@
+{
+ "name": "MapleBun Studio",
+ "short_name": "MapleBun Studio",
+ "start_url": "/index.html",
+ "scope": "/index.html",
+ "display": "browser",
+ "background_color": "#fff6e6",
+ "theme_color": "#2b1246"
+}
