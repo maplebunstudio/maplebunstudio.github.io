@@ -16,10 +16,23 @@ Game 1  : Maple & Cebun: Bug Haven 3D, V211 (repo bug-haven)
           https://maplebunstudio.github.io/bug-haven/
 Game 2  : MAPLE EVOLUTION 3D, V116 + sambungan login dan app studio (repo maple-evolution-3d)
           https://maplebunstudio.github.io/maple-evolution-3d/
+Game 3  : Outroll, game baru, 30 stage dan Mod Infiniti (repo outroll)
+          https://maplebunstudio.github.io/outroll/
 Akan datang: Maple & Cebun: Kembara Van
 Angka Maple Evolution di website: 17 dunia, 12 bentuk, 60 episod. Kalau berubah, website kena dikemas kini.
 
 LOG (yang baru di atas)
+
+[29 Dis 2026] Website
+- Rupa baru seluruh website. Warna cream kekal. Muka depan tunjuk tiga-tiga game sama besar, Outroll ditanda paling latest. Bahagian Outroll gaya komik neon cyan dan pink.
+- Setiap game ada bahagian sendiri. Bahagian baru "Jadikan app" ada ikon untuk semua game.
+- Log masuk dari Outroll sekarang balik semula ke Outroll.
+- Kalau website dibuka dari dalam Instagram, Threads, Facebook atau TikTok, dia cuba pindah ke Chrome atau Safari. Kalau tak jadi, keluar butang dan arahan.
+- Fail baru: trailer-outroll.mp4 dan enam klip-outroll-*.mp4. Fail video lama masih dipakai, jangan padam.
+- Teks dan video Bug Haven 3D dan Maple Evolution 3D sama macam sebelum ni.
+
+[29 Dis 2026] Outroll
+- Page tutorial pasang.html (Android dan iPhone, BM dan English) dalam repo outroll. Kod game tak diubah.
 
 [28 Dis 2026] Website
 - Rupa baru: warna cream dan coklat, menu baru, trailer untuk dua-dua game.
