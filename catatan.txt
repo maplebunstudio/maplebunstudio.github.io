@@ -23,6 +23,10 @@ Angka Maple Evolution di website: 17 dunia, 12 bentuk, 60 episod. Kalau berubah,
 
 LOG (yang baru di atas)
 
+[31 Dis 2026] Website: link sosial
+- Bahagian "Ikut kami" paling bawah: TikTok @rotibulat__, TikTok kedua @maplebun2acc, Instagram @maplebun.studio.
+- Fail yang berubah: index.html dan catatan.txt.
+
 [31 Dis 2026] Website
 - Bahagian baru "Tulis surat untuk kami" dekat bawah, sebelum bahagian akaun. Orang pilih setem game, bagi 1 sampai 5 bun, tulis mesej dan hantar. Tak perlu log masuk. BM dan English.
 - Pemilik baca di https://maplebunstudio.github.io/?peti=1 lepas log masuk Google. Boleh tapis ikut game, tanda dah baca, padam dan salin semua.
