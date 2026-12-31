@@ -16,12 +16,24 @@ Game 1  : Maple & Cebun: Bug Haven 3D, V211 (repo bug-haven)
           https://maplebunstudio.github.io/bug-haven/
 Game 2  : MAPLE EVOLUTION 3D, V116 + sambungan login dan app studio (repo maple-evolution-3d)
           https://maplebunstudio.github.io/maple-evolution-3d/
-Game 3  : Outroll, 30 stage, Mod Infiniti, 44 skin dan leaderboard harian (repo outroll)
+Game 3  : Outroll, 30 stage, Mod Infiniti, Mod Lumba, 44 skin dan leaderboard harian. Boleh main offline (repo outroll)
           https://maplebunstudio.github.io/outroll/
 Akan datang: Maple & Cebun: Kembara Van
 Angka Maple Evolution di website: 17 dunia, 12 bentuk, 60 episod. Kalau berubah, website kena dikemas kini.
 
 LOG (yang baru di atas)
+
+[1 Jan 2027] Outroll V27: Mod Lumba, lobby kawan dan main offline
+- Mod Lumba: siapa sampai garisan dulu, dia menang. Masuk dari pita merah jambu di menu, antara Mod Stage dan Mod Infiniti.
+- Lawan bot: 1, 2 atau 3 bot. Easy, Medium dan Hard. Laju semua orang sama. Hard bermaksud bot lebih pandai mengelak dan halangan lebih gila.
+- Lawan kawan: lobby dengan kod 5 huruf, maksimum 4 orang. Boleh ajak dari senarai kawan atau kongsi link. Perlu login. Tiada chat.
+- Dalam Mod Lumba tiada asap mengejar dan tiada nyawa. Jatuh gaung rugi dua saat. Kuasa tambahan skin dan kad tak dikira, supaya adil.
+- Offline: lepas buka sekali dengan internet, Outroll boleh dibuka dan dimain tanpa internet. Ada tanda Offline di menu. Versi baru tetap masuk sendiri bila online.
+- Fail baru: sw.js dalam repo outroll. Dia simpan game dalam peranti untuk offline. Jangan padam. Dia cuma jaga folder outroll, tak sentuh game lain.
+- Firebase Rules: dua tempat baru dalam outroll (lumba dan ajak). Bahagian lain tak berubah. Rules baru mesti di-Publish sebelum lawan kawan hidup.
+- Save lama kekal. Save ada satu medan baru untuk rekod lumba.
+- Fail: index.html dan sw.js (repo outroll), catatan.txt (repo maplebunstudio.github.io).
+- Website, Bug Haven dan Maple Evolution tak diubah.
 
 [31 Dis 2026] Outroll V26: pentas hidup, lihat penuh, kuasa Maple baru, lagu masa kuasa
 - Maple dan Cebun tiada jantina. Semua tulisan English dalam Outroll dan website dah tak guna she atau he. Untuk tulisan baru, guna nama mereka.
