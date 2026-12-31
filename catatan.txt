@@ -23,6 +23,14 @@ Angka Maple Evolution di website: 17 dunia, 12 bentuk, 60 episod. Kalau berubah,
 
 LOG (yang baru di atas)
 
+[31 Dis 2026] Outroll V25: lagu Bilik Persalinan, Paus Langit baru, swipe senarai skin
+- Bilik Persalinan sekarang ada lagu. Satu lagu asal untuk semua skin bawah Legendary. Lapan skin Legendary dan Mythic ada lagu sendiri, dan lagu tu cuma main dalam bilik.
+- Paus Langit: cara berenang dibuat semula. Dalam bilik ada ombak dan ikan kecil keliling paus. Dalam larian ikan ikut di kiri kanan, dan ombak naik masa pecut dan kuasa.
+- Senarai skin: swipe sekarang jalan walaupun jari bermula atas gambar skin, termasuk lepas skin dipilih. Swipe yang bermula atas butang dalam menu lain pun dibetulkan.
+- Harga skin, kuasa tambahan, save, leaderboard dan Firebase Rules tak berubah.
+- Fail: index.html (repo outroll) dan catatan.txt (repo maplebunstudio.github.io).
+- Website, Bug Haven dan Maple Evolution tak diubah.
+
 [31 Dis 2026] Outroll V24: skin, leaderboard harian, siapa online, cari pemain dan kawan
 - Outroll: Bilik Persalinan 3D dengan 44 skin (22 Maple, 22 Cebun), enam tahap dari Common ke Mythic. Dibeli guna dakwat. Setiap skin ada kuasa tambahan kecil. Butang Cuba bawa ke gelanggang percubaan selama 22 saat.
 - Skin Mythic menukar rupa butang dalam larian.
