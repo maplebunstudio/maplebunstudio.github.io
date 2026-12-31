@@ -23,6 +23,14 @@ Angka Maple Evolution di website: 17 dunia, 12 bentuk, 60 episod. Kalau berubah,
 
 LOG (yang baru di atas)
 
+[1 Jan 2027] Outroll V28: asap mengejar dalam Mod Lumba, skrin Mod Lumba direka semula
+- Asap sekarang mengejar semua pelumba dalam Mod Lumba, lawan bot dan lawan kawan. Peraturan dia sama macam Mod Stage: siapa perlahan, asapnya makin rapat. Bot pun kena kejar.
+- Easy: asap perlahan dan tak menerkam. Medium: asap lebih laju dan sekali sekala menerkam. Hard: asap laju, rapat dan selalu menerkam.
+- Ditelan asap bukan tamat. Pelumba bangun semula dan rugi lebih kurang tiga saat. Orang lain nampak bila seseorang ditelan.
+- Skrin Mod Lumba baru: pelumba 3D sebenar di garisan mula dengan raksasa asap di belakang. Asap berubah ikut tahap yang dipilih. Lobby kawan guna skrin yang sama, dan kawan jatuh masuk ke garisan bila mereka join.
+- Fail: index.html (repo outroll) dan catatan.txt (repo maplebunstudio.github.io).
+- sw.js, Firebase Rules, save, website, Bug Haven dan Maple Evolution tak berubah.
+
 [1 Jan 2027] Outroll V27: Mod Lumba, lobby kawan dan main offline
 - Mod Lumba: siapa sampai garisan dulu, dia menang. Masuk dari pita merah jambu di menu, antara Mod Stage dan Mod Infiniti.
 - Lawan bot: 1, 2 atau 3 bot. Easy, Medium dan Hard. Laju semua orang sama. Hard bermaksud bot lebih pandai mengelak dan halangan lebih gila.
