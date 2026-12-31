@@ -23,6 +23,15 @@ Angka Maple Evolution di website: 17 dunia, 12 bentuk, 60 episod. Kalau berubah,
 
 LOG (yang baru di atas)
 
+[31 Dis 2026] Outroll V26: pentas hidup, lihat penuh, kuasa Maple baru, lagu masa kuasa
+- Maple dan Cebun tiada jantina. Semua tulisan English dalam Outroll dan website dah tak guna she atau he. Untuk tulisan baru, guna nama mereka.
+- Bilik Persalinan: semua skin Legendary dan Mythic ada efek sendiri keliling pentas. Butang baru Lihat penuh sorokkan semua butang, boleh cubit untuk zum.
+- Kuasa Maple: kesemua 22 skin ada animasi sendiri di sekeliling trek. Makin tinggi rarity, makin besar.
+- Bila skin Legendary atau Mythic guna kuasa, lagu skin tu ganti lagu stage sampai kuasa habis. Maple dan Cebun dua-dua.
+- Harga skin, kuasa tambahan, save, leaderboard dan Firebase Rules tak berubah.
+- Fail: index.html (repo outroll), index.html dan catatan.txt (repo maplebunstudio.github.io). Website cuma tukar dua ayat English.
+- Bug Haven dan Maple Evolution tak diubah.
+
 [31 Dis 2026] Outroll V25: lagu Bilik Persalinan, Paus Langit baru, swipe senarai skin
 - Bilik Persalinan sekarang ada lagu. Satu lagu asal untuk semua skin bawah Legendary. Lapan skin Legendary dan Mythic ada lagu sendiri, dan lagu tu cuma main dalam bilik.
 - Paus Langit: cara berenang dibuat semula. Dalam bilik ada ombak dan ikan kecil keliling paus. Dalam larian ikan ikut di kiri kanan, dan ombak naik masa pecut dan kuasa.
