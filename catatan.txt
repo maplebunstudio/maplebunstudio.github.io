@@ -16,12 +16,22 @@ Game 1  : Maple & Cebun: Bug Haven 3D, V211 (repo bug-haven)
           https://maplebunstudio.github.io/bug-haven/
 Game 2  : MAPLE EVOLUTION 3D, V116 + sambungan login dan app studio (repo maple-evolution-3d)
           https://maplebunstudio.github.io/maple-evolution-3d/
-Game 3  : Outroll, game baru, 30 stage dan Mod Infiniti (repo outroll)
+Game 3  : Outroll, 30 stage, Mod Infiniti, 44 skin dan leaderboard harian (repo outroll)
           https://maplebunstudio.github.io/outroll/
 Akan datang: Maple & Cebun: Kembara Van
 Angka Maple Evolution di website: 17 dunia, 12 bentuk, 60 episod. Kalau berubah, website kena dikemas kini.
 
 LOG (yang baru di atas)
+
+[31 Dis 2026] Outroll V24: skin, leaderboard harian, siapa online, cari pemain dan kawan
+- Outroll: Bilik Persalinan 3D dengan 44 skin (22 Maple, 22 Cebun), enam tahap dari Common ke Mythic. Dibeli guna dakwat. Setiap skin ada kuasa tambahan kecil. Butang Cuba bawa ke gelanggang percubaan selama 22 saat.
+- Skin Mythic menukar rupa butang dalam larian.
+- Leaderboard Hari ni: mula semula setiap tengah malam waktu Malaysia. Semua yang lari hari tu dapat dakwat, ikut kedudukan.
+- Menu Outroll tunjuk berapa orang tengah online. Tab Kawan ada Cari pemain, senarai yang tengah online, dan permintaan kawan. Tiada mesej atau chat.
+- Website: lencana "orang tengah main sekarang" pada bahagian Outroll. Dia hilang sendiri kalau tiada siapa main. Dua fakta baru: 44 skin, leaderboard setiap hari.
+- Firebase Rules: ada lima tempat baru dalam outroll (hari, dalam, pemain, minta, geng). Bahagian lain dalam Rules tak berubah. Rules baru mesti di-Publish sebelum bahagian online hidup.
+- Fail: index.html (repo outroll), index.html dan catatan.txt (repo maplebunstudio.github.io).
+- Bug Haven dan Maple Evolution tak diubah.
 
 [31 Dis 2026] Website: link sosial
 - Bahagian "Ikut kami" paling bawah: TikTok @rotibulat__, TikTok kedua @maplebun2acc, Instagram @maplebun.studio.
