@@ -23,6 +23,17 @@ Angka Maple Evolution di website: 17 dunia, 12 bentuk, 60 episod. Kalau berubah,
 
 LOG (yang baru di atas)
 
+[1 Jan 2027] Outroll V30: betulkan asap makan berulang, mod tonton kawan dan pentas juara
+- Masalah: lepas pelumba ditelan asap dan hidup balik, asap terus kejar laju dan telan dia lagi sebelum dia sempat bergerak. Dia tersangkut dan tak boleh habiskan lumba. Paling teruk di Medium dan Hard.
+- Sekarang lepas hidup balik, asap tunggu sampai pelumba tu betul-betul bergerak, lepas tu baru dia laju balik sedikit demi sedikit. Kalau golek tadi dikunci, kunci tu kekal.
+- Lawan kawan: sebaik sahaja seorang sampai garisan, asap tak telan sesiapa lagi. Semua orang boleh habiskan lumba.
+- Mod tonton: siapa yang dah sampai boleh tengok kawan yang masih berlumba dari kamera dia. Leret atau ketik nama untuk tukar orang, butang kamera untuk tukar pandangan. Lawan bot pun ada, dan boleh terus ke keputusan.
+- Pentas juara: keluar bila semua orang dah sampai. Tiang nombor 3, 2 dan 1 naik satu per satu, Cebun pemenang bawa mahkota, lepas tu nama pemenang dan senarai masa.
+- Kawan yang terputus, atau berhenti main hampir seminit, tak menahan keputusan orang lain.
+- Semua pemain dalam satu lobby kena guna versi baru ni supaya pentas keluar serentak.
+- Fail: index.html (repo outroll) dan catatan.txt (repo maplebunstudio.github.io).
+- sw.js, Firebase Rules, save, website, Bug Haven dan Maple Evolution tak berubah.
+
 [1 Jan 2027] Outroll V29: betulkan kiraan pemain online
 - Masalah: tutup dan buka semula game dikira sebagai orang baru selama lebih kurang 2 minit, jadi nombor online jadi lebih daripada yang sebenar.
 - Sekarang satu peranti dikira sekali sahaja, berapa kali pun game dibuka.
