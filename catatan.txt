@@ -23,6 +23,13 @@ Angka Maple Evolution di website: 17 dunia, 12 bentuk, 60 episod. Kalau berubah,
 
 LOG (yang baru di atas)
 
+[1 Jan 2027] Outroll V29: betulkan kiraan pemain online
+- Masalah: tutup dan buka semula game dikira sebagai orang baru selama lebih kurang 2 minit, jadi nombor online jadi lebih daripada yang sebenar.
+- Sekarang satu peranti dikira sekali sahaja, berapa kali pun game dibuka.
+- Senarai pemain online sekarang tunjuk diri sendiri, dan tulis berapa orang lagi yang tak bernama (belum login, atau pilih untuk tak ditunjukkan). Jumlahnya sama dengan nombor di menu.
+- Fail: index.html (repo outroll) dan catatan.txt (repo maplebunstudio.github.io).
+- sw.js, Firebase Rules, save, website, Bug Haven dan Maple Evolution tak berubah.
+
 [1 Jan 2027] Outroll V28: asap mengejar dalam Mod Lumba, skrin Mod Lumba direka semula
 - Asap sekarang mengejar semua pelumba dalam Mod Lumba, lawan bot dan lawan kawan. Peraturan dia sama macam Mod Stage: siapa perlahan, asapnya makin rapat. Bot pun kena kejar.
 - Easy: asap perlahan dan tak menerkam. Medium: asap lebih laju dan sekali sekala menerkam. Hard: asap laju, rapat dan selalu menerkam.
